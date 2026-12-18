@@ -21,9 +21,6 @@ format:
 
 crossref:
   chapters: true
-  custom:
-    - kind: float
-      key: not
-      latex-env: notation
-      reference-prefix: Notation
-      space-before-numbering: true
+  
+filters:
+  - theorems.lua

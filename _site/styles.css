@@ -1,5 +1,12 @@
 /* Shared layout for all theorem-like blocks */
-.theorem, .definition, .quarto-float-not, .lemma, .corollary, .proposition, .example {
+.theorem,
+.definition,
+.conjecture,
+.lemma,
+.corollary,
+.proposition,
+.remark,
+.example {
   padding: 1rem 1.25rem;
   margin: 1.5rem 0;
   border-left: 4px solid rgb(255, 191, 203);
@@ -15,14 +22,30 @@
   margin-bottom: 0.4rem;
 }
 
+.theorem a,
+.lemma a,
+.corollary a,
+.proposition a,
+.remark a{
+  color: rgb(255, 191, 203);
+  text-decoration: none;
+  cursor: default;
+}
+
 /* Optional: Distinct color accent for Definitions */
-.definition, .quarto-float-not {
+.definition {
   border-left-color: rgb(6, 149, 148);
   background-color: rgba(6, 149, 148, 0.1);
 }
 
-.definition .theorem-title, .quarto-float-not .theorem-title {
+.definition .theorem-title {
   color: rgb(6, 149, 148);
+}
+
+.definition a {
+  color: rgb(6, 149, 148);
+  text-decoration: none;
+  cursor: default;
 }
 
 .example {
@@ -41,3 +64,7 @@
   border-left: 2px solid #999;
 }
 
+.callout.callout-note {
+  border-left-color: rgb(6, 149, 148);
+  background-color: rgba(6, 149, 148, 0.1);
+}

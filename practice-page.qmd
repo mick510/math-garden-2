@@ -1,5 +1,6 @@
 ---
 title: "Practice page"
+theorem-prefix: "1"
 ---
 
 ::: {.hidden}
@@ -9,27 +10,29 @@ $$
 $$
 :::
 
-::: {#def-vector-space}
-## Vector Space
-*(Placed before any `#` heading → renders as **Definition 0.1**)*
+::: {.definition #d-function}
+@d-function
+
+A function is a mapping between two sets.
 :::
 
-::: {#not-field}
-*(Placed before any `#` heading → renders as **Notation 0.1**)*
+::: {.theorem #t-unique}
+@t-unique
+
+Every function has a unique output for each input.
 :::
 
-# Basis and Dimension
-
-::: {#thm-basis}
-## Basis Theorem
-*(Placed under `#` Section 1 → renders as **Theorem 1.1**)*
+::: {.definition #d-domain}
+The domain is the set of inputs of a function.
 :::
 
-::: {.proof}
-Lets see
+::: {.lemma #l-example}
+@l-example
+
+A function maps every element of its domain to exactly one element of its codomain.
 :::
 
-::: {#exm-r3}
-## Standard Basis of $\mathbb{R}^3$
-*(Placed under `#` Section 1 → renders as **Example 1.1**)*
-:::
+As established in @d-function, a function maps
+elements between sets.
+
+We can use @t-unique to establish that...
