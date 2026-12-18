@@ -1,0 +1,43 @@
+/* Shared layout for all theorem-like blocks */
+.theorem, .definition, .quarto-float-not, .lemma, .corollary, .proposition, .example {
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  border-left: 4px solid rgb(255, 191, 203);
+  background-color: rgba(255, 191, 203, 0.1);
+  border-radius: 4px;
+}
+
+/* Style the "Theorem 1 (Title)" header */
+.theorem-title {
+  display: block;
+  font-weight: 700;
+  color: rgb(255, 191, 203);
+  margin-bottom: 0.4rem;
+}
+
+/* Optional: Distinct color accent for Definitions */
+.definition, .quarto-float-not {
+  border-left-color: rgb(6, 149, 148);
+  background-color: rgba(6, 149, 148, 0.1);
+}
+
+.definition .theorem-title, .quarto-float-not .theorem-title {
+  color: rgb(6, 149, 148);
+}
+
+.example {
+  border-left-color: rgb(255, 141, 86);
+  background-color: rgba(255, 141, 86, 0.1);
+}
+
+.example .theorem-title {
+  color: rgb(255, 141, 86);
+}
+
+/* Optional: Subtle styling for Proofs */
+.proof {
+  padding: 0.75rem 1.25rem;
+  margin: 1rem 0 1.5rem 0;
+  border-left: 2px solid #999;
+}
+

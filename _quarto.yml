@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "M's Archives"
+  navbar:
+    background: primary
+    search: true
+    left:
+      - text: "Welcome"
+        href: welcome.qmd
+      - text: "Refined Notes"
+        menu:
+          - math-logic.qmd
+          
+format:
+  html:
+    theme: darkly
+    css: styles.css
+    number-sections: true
+
+crossref:
+  chapters: true
+  custom:
+    - kind: float
+      key: not
+      latex-env: notation
+      reference-prefix: Notation
+      space-before-numbering: true

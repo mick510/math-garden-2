@@ -1,0 +1,35 @@
+---
+title: "Practice page"
+---
+
+::: {.hidden}
+$$
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+$$
+:::
+
+::: {#def-vector-space}
+## Vector Space
+*(Placed before any `#` heading → renders as **Definition 0.1**)*
+:::
+
+::: {#not-field}
+*(Placed before any `#` heading → renders as **Notation 0.1**)*
+:::
+
+# Basis and Dimension
+
+::: {#thm-basis}
+## Basis Theorem
+*(Placed under `#` Section 1 → renders as **Theorem 1.1**)*
+:::
+
+::: {.proof}
+Lets see
+:::
+
+::: {#exm-r3}
+## Standard Basis of $\mathbb{R}^3$
+*(Placed under `#` Section 1 → renders as **Example 1.1**)*
+:::

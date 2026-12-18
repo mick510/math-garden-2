@@ -1,0 +1,9 @@
+[
+  {
+    "objectID": "practice-page.html",
+    "href": "practice-page.html",
+    "title": "Practice page",
+    "section": "",
+    "text": "\\[\n\\newcommand{\\Z}{\\mathbb{Z}}\n\\newcommand{\\N}{\\mathbb{N}}\n\\]\n\n\nDefinition 1 (Vector Space) (Placed before any # heading → renders as Definition 0.1)\n\n\n\n\n(Placed before any # heading → renders as Notation 0.1)\n\n\nNotation 1\n\n\n\n\n1 Basis and Dimension\n\nTheorem 1.1 (Basis Theorem) (Placed under # Section 1 → renders as Theorem 1.1)\n\n\nProof. Lets see\n\n\nExample 1.1 (Standard Basis of \\(\\mathbb{R}^3\\)) (Placed under # Section 1 → renders as Example 1.1)"
+  }
+]
